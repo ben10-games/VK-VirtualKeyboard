@@ -1,0 +1,33 @@
+# --- Android / Gradle ---
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/app/build
+/app/release
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# --- Signing keys: NEVER commit these ---
+*.jks
+*.keystore
+
+# --- Windows companion (Python) ---
+windows/__pycache__/
+windows/dist/
+windows/build/
+windows/*.spec
+windows/.venv/
+windows/venv/
+
+# --- OS junk ---
+Thumbs.db
+desktop.ini

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VK Keyboard</string>
+    <string name="subtype_en_US">English (US)</string>
+
+    <string name="setup_title">VK — Virtual Keyboard</string>
+    <string name="setup_step1">Set Up Keyboard</string>
+    <string name="setup_step1_desc">Tap below, turn VK Keyboard on, then pick it when your phone asks which keyboard to use.</string>
+    <string name="btn_enable_keyboard">Enable VK Keyboard</string>
+    <string name="setup_step3">Connect to PC</string>
+    <string name="setup_step3_desc">Make sure your phone and PC are on the same Wi-Fi, then enter the IP address shown in VK Companion.</string>
+    <string name="ip_hint">PC IP address, e.g. 192.168.1.42</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="status_not_connected">Not Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_error">Connection failed</string>
+    <string name="keyboard_not_enabled">VK Keyboard is not enabled yet</string>
+    <string name="keyboard_enabled">VK Keyboard is enabled ✓</string>
+</resources>
